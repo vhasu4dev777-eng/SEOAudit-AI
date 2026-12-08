@@ -14,7 +14,7 @@
 
 - Live Gemini and PageSpeed runs require keys and a supported Gemini model ID.
 - Sri Mandir crawling was skipped because the robots policy could not be verified from the environment. The case study records findings from a permitted alternative.
-- GitHub CLI is unavailable in the environment. Public publishing requires CLI authentication and explicit visibility approval. No remote repository was created.
+- Source, tests, documentation and screenshots are published on the [public GitHub repository](https://github.com/vhasu4dev777-eng/SEOAudit-AI). GitHub's web upload created separate commits. The original development commits remain in the local checkout.
 
 ## Future scope
 
