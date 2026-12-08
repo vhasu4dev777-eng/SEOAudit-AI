@@ -1,0 +1,14 @@
+streamlit>=1.54,<2
+requests>=2.32,<3
+beautifulsoup4>=4.13,<5
+pandas>=2.2,<4
+numpy>=2.1,<3
+scikit-learn>=1.6,<2
+plotly>=6,<7
+reportlab>=4,<5
+python-dotenv>=1,<2
+defusedxml>=0.7,<1
+protego>=0.6,<1
+urllib3>=2.2,<3
+certifi
+pytest>=8,<10
