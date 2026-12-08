@@ -16,6 +16,8 @@ SEOAudit AI is a local Streamlit application for auditing public website HTML, p
 ## Architecture
 
 ~~~mermaid
+**[Try the live app on Streamlit](https://seoaudit-ai.streamlit.app/)**
+
 flowchart LR
     UI[Streamlit workspace] --> Crawler[Bounded public HTML crawler]
     Crawler --> Audit[On-page, technical and readiness checks]
